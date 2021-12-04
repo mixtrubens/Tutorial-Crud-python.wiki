@@ -7,7 +7,7 @@
 
 >>git branch -M Principal
 
->>git remote add origin https://github.com/mixtrubens/testeeeeees.git
+>>git remote add origin https://github.com/mixtrubens/Tutorial-Crud-python.git
 
 >>git push -u origin Principal
 
